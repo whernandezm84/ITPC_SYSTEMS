@@ -1,0 +1,56 @@
+/* Estilos generales de la aplicación */
+.root {
+    -fx-font-family: 'Segoe UI', Arial, sans-serif;
+    -fx-base: #0066cc; /* Azul ITPC */
+}
+
+/* Estilo para los botones principales */
+.button {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 8 15 8 15;
+}
+
+.button-primary {
+    -fx-background-color: #0066cc; /* Azul ITPC */
+}
+
+.button-primary:hover {
+    -fx-background-color: #0052a3;
+}
+
+/* Estilo para los campos de texto */
+.text-field, .password-field {
+    -fx-background-radius: 3;
+    -fx-border-color: #0066cc;
+    -fx-border-radius: 3;
+    -fx-border-width: 1;
+    -fx-padding: 5;
+}
+
+/* Estilo para las tablas */
+.table-view {
+    -fx-font-size: 12px;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #0066cc;
+    -fx-text-fill: white;
+}
+
+/* Estilo para los títulos */
+.title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0066cc;
+}
+
+/* Estilo para el panel de login */
+.login-panel {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 0);
+}

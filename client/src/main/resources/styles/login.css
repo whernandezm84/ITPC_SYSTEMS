@@ -1,0 +1,44 @@
+/* Fondo del login */
+.login-background {
+    -fx-background-color: linear-gradient(to bottom right, #0066cc, #00aaff);
+}
+
+/* Estilo del panel de login */
+.login-container {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 30;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 0);
+}
+
+/* Estilo del título */
+.login-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0066cc;
+    -fx-padding: 0 0 20 0;
+}
+
+/* Estilo de los botones del login */
+.login-button {
+    -fx-background-color: #0066cc;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 10 25 10 25;
+}
+
+.login-button:hover {
+    -fx-background-color: #0052a3;
+}
+
+/* Estilo del enlace de recuperación */
+.recovery-link {
+    -fx-text-fill: #0066cc;
+    -fx-underline: true;
+    -fx-cursor: hand;
+}
+
+.recovery-link:hover {
+    -fx-text-fill: #0052a3;
+}
